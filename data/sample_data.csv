@@ -1,0 +1,13 @@
+region,product,monthly_sales,revenue,customer_satisfaction
+North,Laptop,120,720000,4.3
+South,Laptop,95,570000,4.1
+East,Laptop,80,480000,3.9
+West,Laptop,110,660000,4.2
+North,Phone,200,1000000,4.6
+South,Phone,180,900000,4.4
+East,Phone,160,800000,4.0
+West,Phone,190,950000,4.5
+North,Tablet,60,300000,3.8
+South,Tablet,55,275000,3.9
+East,Tablet,50,250000,3.6
+West,Tablet,58,290000,3.7
